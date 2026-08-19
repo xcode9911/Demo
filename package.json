@@ -1,0 +1,23 @@
+{
+  "name": "demo",
+  "version": "1.0.0",
+  "description": "thi is a backend project ",
+  "homepage": "https://github.com/xcode9911/Demo#readme",
+  "bugs": {
+    "url": "https://github.com/xcode9911/Demo/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xcode9911/Demo.git"
+  },
+  "license": "ISC",
+  "author": "himanshu",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
